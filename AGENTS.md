@@ -14,3 +14,17 @@ Start with [CONTRIBUTING.md](CONTRIBUTING.md).
 - Run `npm run validate` after changing skills, manifests, or repository tooling.
   These checks are structural, not agent evaluations.
 - Plugin versions are maintained manually.
+
+## References and evidence
+
+Unless a human explicitly authorizes the specific reference:
+
+- Do not link to private GitHub repositories or their contents.
+- Do not refer to Azure DevOps (AzDO) pipeline run IDs, including in URLs.
+- Do not refer to commit hashes from Azure DevOps repositories, including
+  abbreviated hashes and hashes embedded in URLs.
+
+Apply these restrictions to repository files, commit messages, pull requests,
+issues, and agent responses. Existing references are not authorization to repeat
+them. Use public sources or describe the relevant evidence without the restricted
+links or identifiers.
