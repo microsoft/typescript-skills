@@ -106,6 +106,9 @@ Action describes what the user action is, e.g. running `tsc`, doing something in
 For editor bugs, you can speak LSP directly to tsc to verify the issue.
 Your report should be framed in terms of human verbs in the editor, though (e.g. "invoke signature help on this line").
 
+Shell scripts to run repros are generally not advised; we would prefer prose since shell scripts are a common attack vector.
+If a shell script is really the best way to show a repro, make sure each command is easily readable by a human for safety.
+
 You should double-check that your minimal example still reproduces the bug you started with.
 
 ## Expected Behavior
