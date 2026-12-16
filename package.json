@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "ajv": "8.20.0",
-    "markdownlint-cli": "0.49.1",
+    "markdownlint-cli": "0.50.1",
     "prettier": "3.8.1",
     "yaml": "2.9.1"
   },
